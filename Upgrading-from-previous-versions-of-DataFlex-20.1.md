@@ -1,0 +1,2 @@
+# Upgrading
+Some small changes has been made that would require some small code changes. The main reason is to make it very clear that you are dealing with text vs data. This is really important as the old versions was able to handle binary data in strings. This is not a good idea as strings are treated as utf-8 formatted text by the runtime. Instead the UCHAR methods from the cFileSystemUchar class has been included in the new cFileSystem.
