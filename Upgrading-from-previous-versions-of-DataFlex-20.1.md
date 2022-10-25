@@ -11,6 +11,8 @@ Note that every file and directory names are in Unicode. They are no longer OEM 
 
 `BinaryFileWriteUChar` is the new method to use for writing data.
 
+`DirectoryIsEmpty` has been renamed to `DirectoryIsEmpty` to follow the Directory... method prefix.
+
 The undocumented CSV methods has been removed for now. They need some work to be able to work with data (uchar) instead of strings. The previous code are in the branch "csv".
 
 New methods:
