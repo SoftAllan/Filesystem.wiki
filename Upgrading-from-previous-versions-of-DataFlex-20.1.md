@@ -25,3 +25,5 @@ New methods:
 - DirectoryIsEmpty
 - ValidFileName
 - DoDumpString
+- CheckForFileInUse
+
