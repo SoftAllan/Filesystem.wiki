@@ -13,7 +13,9 @@ Note that every file and directory names are in Unicode. They are no longer OEM 
 
 `IsDirectoryEmpty` has been renamed to `DirectoryIsEmpty` to follow the Directory... method prefix.
 
-The undocumented CSV methods has been removed for now. They need some work to be able to work with data (uchar) instead of strings. The previous code are in the branch "csv".
+`BinaryFileReadCachedUntilMatch` has been changed to `BinaryFileReadUCharUntilMatch`. This indicates finding on data. A new text version has been added called `BinaryFileReadTextUntilMatch`. This is just a wrapper method for the `BinaryFileReadUCharUntilMatch` method but designed for text only reading and comparison.
+
+`BinaryFileReadCachedLN` has been changed to `BinaryFileReadLN`. This uses CR_LF as the search value. It is just a wrapper method for `BinaryFileReadTextUntilMatch`. If you need to use other line termination string as search string value use the `BinaryFileReadTextUntilMatch` or `BinaryFileReadUCharUntilMatch`
 
 New methods:
 - FileReadOnly property
@@ -26,4 +28,8 @@ New methods:
 - ValidFileName
 - DoDumpString
 - CheckForFileInUse
+
+Some undocumented CSV methods has been removed for now.
+- BinaryFileReadCachedCSV
+- Property BinaryFileCachedPosition
 
