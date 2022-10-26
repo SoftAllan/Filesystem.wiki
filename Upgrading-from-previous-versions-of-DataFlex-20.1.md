@@ -15,7 +15,7 @@ Note that every file and directory names are in Unicode. They are no longer OEM 
 
 `BinaryFileReadCachedUntilMatch` has been changed to `BinaryFileReadUCharUntilMatch`. This indicates finding on data. A new text version has been added called `BinaryFileReadTextUntilMatch`. This is just a wrapper method for the `BinaryFileReadUCharUntilMatch` method but designed for text only reading and comparison.
 
-`BinaryFileReadCachedLN` has been changed to `BinaryFileReadLN`. This uses CR_LF as the search value. It is just a wrapper method for `BinaryFileReadTextUntilMatch`. If you need to use other line termination string as search string value use the `BinaryFileReadTextUntilMatch` or `BinaryFileReadUCharUntilMatch`
+`BinaryFileReadCachedLN` has been renamed to `BinaryFileReadLN`.
 
 New methods:
 - FileReadOnly property
