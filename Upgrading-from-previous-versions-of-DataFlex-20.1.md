@@ -28,6 +28,7 @@ New methods:
 - ValidFileName
 - DoDumpString
 - CheckForFileInUse
+- DirectoryCreateEx
 
 Some undocumented CSV methods has been removed for now.
 - BinaryFileReadCachedCSV
