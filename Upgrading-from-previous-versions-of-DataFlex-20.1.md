@@ -29,6 +29,7 @@ New methods:
 - DoDumpString
 - CheckForFileInUse
 - DirectoryCreateEx
+- FileSizeInKB
 
 Some undocumented CSV methods has been removed for now.
 - BinaryFileReadCachedCSV
